@@ -1,0 +1,17 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+env/
+venv/
+
+# IDE
+.vscode/
+.DS_Store
+
+# generated
+outputs/
+
+# data
+data/
